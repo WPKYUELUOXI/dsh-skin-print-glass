@@ -1,0 +1,6 @@
+# One Host row carrying the Client plugin. The Host side is inert on purpose:
+# every visual change is a design-token override applied in the browser.
+- insert:
+    - id: dsh-skin-print-glass
+      name: 'dsh-skin-print-glass'
+      config: {}
